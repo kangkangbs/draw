@@ -8,10 +8,22 @@
           <mxGeometry height="90" width="120" x="30" y="50" as="geometry" />
         </mxCell>
         <mxCell id="elCfrfV0PTKdatJgfWiT-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="聚合&amp;nbsp;&lt;div&gt;逻辑一致性&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="120" x="210" y="120" as="geometry" />
+          <mxGeometry height="70" width="120" x="200" y="180" as="geometry" />
         </mxCell>
         <mxCell id="elCfrfV0PTKdatJgfWiT-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="事件" vertex="1">
-          <mxGeometry height="90" width="120" x="390" y="200" as="geometry" />
+          <mxGeometry height="90" width="120" x="380" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="elCfrfV0PTKdatJgfWiT-5" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.016;exitY=0.952;exitDx=0;exitDy=0;exitPerimeter=0;" target="elCfrfV0PTKdatJgfWiT-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="139.99999999999994" y="140.00000000000006" as="sourcePoint" />
+            <mxPoint x="267.57359312880726" y="180.25126265847086" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="elCfrfV0PTKdatJgfWiT-6" edge="1" parent="1" source="elCfrfV0PTKdatJgfWiT-2" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.444;entryDx=0;entryDy=0;entryPerimeter=0;" target="elCfrfV0PTKdatJgfWiT-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="190" as="sourcePoint" />
+            <mxPoint x="310" y="140" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
