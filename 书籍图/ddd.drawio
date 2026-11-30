@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="mlTvhHJMCzjTlvT-MSnF">
-    <mxGraphModel dx="993" dy="1151" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1899" dy="1151" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -331,6 +331,27 @@
         </mxCell>
         <mxCell id="hUKBLSRyeFTqKpF9iW8E-77" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="UI" vertex="1">
           <mxGeometry height="30" width="60" x="530" y="1494" as="geometry" />
+        </mxCell>
+        <mxCell id="hUKBLSRyeFTqKpF9iW8E-156" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;" value="领域层" vertex="1">
+          <mxGeometry height="228" width="274" x="174.26" y="1886" as="geometry" />
+        </mxCell>
+        <mxCell id="hUKBLSRyeFTqKpF9iW8E-157" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rotation=-75;" value="API" vertex="1">
+          <mxGeometry height="60" width="120" x="75" y="1903" as="geometry" />
+        </mxCell>
+        <mxCell id="hUKBLSRyeFTqKpF9iW8E-158" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rotation=-105;" value="API" vertex="1">
+          <mxGeometry height="60" width="120" x="74.9969174948233" y="2043.0001209304196" as="geometry" />
+        </mxCell>
+        <mxCell id="hUKBLSRyeFTqKpF9iW8E-159" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rotation=105;" value="SPI" vertex="1">
+          <mxGeometry height="60" width="120" x="429.9969174948233" y="2045.0001209304196" as="geometry" />
+        </mxCell>
+        <mxCell id="hUKBLSRyeFTqKpF9iW8E-160" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;rotation=75;" value="SPI" vertex="1">
+          <mxGeometry height="60" width="120" x="429.9969174948233" y="1905.0001209304194" as="geometry" />
+        </mxCell>
+        <mxCell id="hUKBLSRyeFTqKpF9iW8E-161" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="表现层" vertex="1">
+          <mxGeometry height="208" width="120" x="-76" y="1908" as="geometry" />
+        </mxCell>
+        <mxCell id="hUKBLSRyeFTqKpF9iW8E-162" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="基础设施层" vertex="1">
+          <mxGeometry height="208" width="120" x="593" y="1900" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
